@@ -26,6 +26,7 @@ A portfolio website is a great way to:
 | Baqir Naqvi | [baqirnaqvi.dev](https://www.baqirnaqvi.dev/) | Next.js, React, Tailwind CSS, TypeScript, Vercel |
 | Korey Wang Tianru | [korey2028.tech](https://korey2028.tech/) | HTML, CSS, Cloudflare |
 | Oleg Vishnevsky | [lovelyfriendly.com](https://lovelyfriendly.com/) | HTML, CSS, JavaScript, Cloudflare |
+| Egor Kalinin | [kalinin.ai](https://kalinin.ai/) | HTML, CSS, JavaScript |
 <!-- portfolios:end -->
 
 ## Contribution 📖
